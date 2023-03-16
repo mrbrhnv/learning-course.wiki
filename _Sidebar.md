@@ -1,1 +1,1 @@
-* Термины и сокращения
+* Термины и сокращения](https://github.com/mrbrhnv/learning-course/wiki/Термины-и-обозначения)
